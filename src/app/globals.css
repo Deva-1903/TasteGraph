@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 44 43% 98%;
+  --foreground: 220 28% 13%;
+  --card: 0 0% 100%;
+  --card-foreground: 220 28% 13%;
+  --primary: 221 72% 36%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 201 35% 92%;
+  --secondary-foreground: 220 28% 13%;
+  --muted: 42 30% 94%;
+  --muted-foreground: 219 14% 38%;
+  --accent: 32 52% 90%;
+  --accent-foreground: 220 28% 13%;
+  --destructive: 0 70% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 210 18% 84%;
+  --input: 210 18% 84%;
+  --ring: 221 72% 36%;
+  --radius: 0.8rem;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  font-family: "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif;
+  background-image: radial-gradient(circle at 10% 10%, rgba(140, 190, 210, 0.12), transparent 35%),
+    radial-gradient(circle at 90% 15%, rgba(250, 214, 150, 0.18), transparent 40%);
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+}
